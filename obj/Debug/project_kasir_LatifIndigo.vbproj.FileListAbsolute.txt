@@ -1,0 +1,30 @@
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\bin\Debug\project_kasir_danish.exe.config
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\bin\Debug\project_kasir_danish.exe
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\bin\Debug\project_kasir_danish.pdb
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\bin\Debug\project_kasir_danish.xml
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.Barang.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.Form1.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.Form2.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.HOME.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.Resources.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.PEMBELI.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_LatifIndigo.vbproj.GenerateResource.Cache
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.exe
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.xml
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_danish - Copy\project_kasir_danish\obj\Debug\project_kasir_danish.pdb
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\bin\Debug\project_kasir_danish.exe.config
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.exe
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.xml
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.pdb
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\bin\Debug\project_kasir_danish.exe
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\bin\Debug\project_kasir_danish.pdb
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\bin\Debug\project_kasir_danish.xml
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.Barang.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.Admin.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.Form2.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.HOME.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.Resources.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.PEMBELI.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_LatifIndigo.vbproj.GenerateResource.Cache
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.SUPPLIER.resources
+C:\Users\FABIAN\OneDrive\Documents\project_kasir_fls\project_kasir_fls\obj\Debug\project_kasir_danish.PENJUALAN.resources
